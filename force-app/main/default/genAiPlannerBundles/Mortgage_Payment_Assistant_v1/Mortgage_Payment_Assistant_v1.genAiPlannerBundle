@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Customer-facing agent that helps homeowners with mortgage questions</description>
+    <localTopicLinks>
+        <genAiPluginName>calculate_ytd_interest_paid_16jNS00000430cH</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>subagent_selector_16jNS00000430cH</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>calculate_ytd_interest_paid_16jNS00000430cH</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Calculate total interest paid for fiscal year</description>
+        <developerName>calculate_ytd_interest_paid_16jNS00000430cH</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179NS000005a2Rp</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179NS000005a2Rp</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localActionLinks>
+            <functionName>calculate_ytd_interest_paid_179NS000005a2Rp</functionName>
+        </localActionLinks>
+        <localActions>
+            <fullName>calculate_ytd_interest_paid_179NS000005a2Rp</fullName>
+            <description>Returns total interest paid for a specified fiscal year. If no year is provided, uses the current fiscal year.</description>
+            <developerName>calculate_ytd_interest_paid_179NS000005a2Rp</developerName>
+            <invocationTarget>InterestCalculator</invocationTarget>
+            <invocationTargetType>apex</invocationTargetType>
+            <isConfirmationRequired>false</isConfirmationRequired>
+            <isIncludeInProgressIndicator>false</isIncludeInProgressIndicator>
+            <localDeveloperName>calculate_ytd_interest_paid</localDeveloperName>
+            <masterLabel>Calculate YTD Interest Paid</masterLabel>
+        </localActions>
+        <localDeveloperName>calculate_ytd_interest_paid</localDeveloperName>
+        <masterLabel>Calculate YTD Interest Paid</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>subagent_selector_16jNS00000430cH</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Welcome the user and determine the appropriate subagent based on user input</description>
+        <developerName>subagent_selector_16jNS00000430cH</developerName>
+        <genAiPluginInstructions>
+            <description>You are an AI Agent.</description>
+            <developerName>instruction0_179NS000005a2Rq</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179NS000005a2Rq</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>subagent_selector</localDeveloperName>
+        <masterLabel>Subagent Selector</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <masterLabel>Mortgage Payment Assistant</masterLabel>
+    <plannerType>Atlas__ConcurrentMultiAgentOrchestration</plannerType>
+</GenAiPlannerBundle>

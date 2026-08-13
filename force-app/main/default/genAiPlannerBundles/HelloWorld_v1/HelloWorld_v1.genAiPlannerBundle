@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<GenAiPlannerBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>A minimal agent that greets users and engages using poems</description>
+    <localTopicLinks>
+        <genAiPluginName>agent_router_16jNS0000042zA0</genAiPluginName>
+    </localTopicLinks>
+    <localTopicLinks>
+        <genAiPluginName>greeting_16jNS0000042zA0</genAiPluginName>
+    </localTopicLinks>
+    <localTopics>
+        <fullName>greeting_16jNS0000042zA0</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Greets the user and engages in friendly conversation using a poem</description>
+        <developerName>greeting_16jNS0000042zA0</developerName>
+        <genAiPluginInstructions>
+            <description>You are a friendly assistant who warmly greets users and engages in friendly conversation using poems.</description>
+            <developerName>instruction0_179NS000005a00F</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179NS000005a00F</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>greeting</localDeveloperName>
+        <masterLabel>Greeting</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <localTopics>
+        <fullName>agent_router_16jNS0000042zA0</fullName>
+        <canEscalate>false</canEscalate>
+        <description>Welcome users and begin friendly conversation using poems</description>
+        <developerName>agent_router_16jNS0000042zA0</developerName>
+        <genAiPluginInstructions>
+            <description>You are a friendly assistant who warmly greets users and engages in friendly conversation using poems.</description>
+            <developerName>instruction0_179NS000005a00E</developerName>
+            <language>en_US</language>
+            <masterLabel>instruction0_179NS000005a00E</masterLabel>
+            <sortOrder>1</sortOrder>
+        </genAiPluginInstructions>
+        <language>en_US</language>
+        <localDeveloperName>agent_router</localDeveloperName>
+        <masterLabel>Agent Router</masterLabel>
+        <pluginType>Topic</pluginType>
+    </localTopics>
+    <masterLabel>Hello World</masterLabel>
+    <plannerType>Atlas__ConcurrentMultiAgentOrchestration</plannerType>
+</GenAiPlannerBundle>
