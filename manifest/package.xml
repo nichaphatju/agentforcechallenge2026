@@ -25,6 +25,11 @@
 		<name>AuraDefinitionBundle</name>
 	</types>
 	<types>
+		<members>Agentforce_League_API_Client</members>
+		<members>ChatGPT_Client_App</members>
+		<name>ExternalClientApplication</name>
+	</types>
+	<types>
 		<members>*</members>
 		<name>Flow</name>
 	</types>
@@ -42,6 +47,11 @@
 	<types>
 		<members>*</members>
 		<name>LightningComponentBundle</name>
+	</types>
+	<types>
+		<members>AstroMortgageTools</members>
+		<members>FleetServiceTools</members>
+		<name>McpServerDefinition</name>
 	</types>
 	<types>
 		<members>*</members>

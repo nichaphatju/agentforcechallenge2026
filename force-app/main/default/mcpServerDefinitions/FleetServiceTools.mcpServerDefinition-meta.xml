@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<McpServerDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Surfaces vehicle risk from Salesforce — overdue maintenance, open recalls/service cases, and upcoming service due dates — to help teams flag and prioritize at-risk vehicles.</description>
+    <masterLabel>Fleet Service Tools</masterLabel>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>fa:flow-Vehicle_Service_Risk_Score</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>Vehicle_Service_Risk_Score</operation>
+        </apiDefinition>
+        <destructive>false</destructive>
+        <idempotent>false</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>false</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>Vehicle_Service_Risk_Scoreflow_Vehicle_Service_Risk_Score</toolName>
+        <toolTitle>Vehicle_Service_Risk_Score</toolTitle>
+    </tools>
+</McpServerDefinition>

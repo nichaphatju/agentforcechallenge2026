@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExternalClientApplication xmlns="http://soap.sforce.com/2006/04/metadata">
+    <contactEmail>jerry.thomas@salesforce.com</contactEmail>
+    <description>Pre-provisioned External Client App for the Agentforce League challenge. Lets participants call the Agent API without building OAuth config from scratch. Client credentials flow.</description>
+    <distributionState>Local</distributionState>
+    <isProtected>false</isProtected>
+    <label>Agentforce League API Client</label>
+    <orgScopedExternalApp>00DWU00000onPJp:Agentforce_League_API_Client</orgScopedExternalApp>
+</ExternalClientApplication>
